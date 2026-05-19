@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <link rel="icon" type="image/png" href="../IMAGES/VV LOGO.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/VV.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VISION VERTE</title>
+    <style>
+ 
+        .stats-banner {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            max-width: 900px;
+        }
+ 
+        .stat-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(60, 243, 151, 0.15);
+            border-radius: 12px;
+            padding: 2rem 1.5rem;
+            text-align: center;
+        }
+ 
+        .stat-value {
+            text-transform: uppercase;
+            font-size: clamp(2rem, 5vw, 3rem);
+            font-weight: 800;
+            color: var(--vert-fluo);
+            line-height: 1.1;
+            margin-bottom: 10px;
+        }
+ 
+        .stat-label {
+            font-size: 0.7rem;
+            font-weight: 600;
+            color: var(--vert-muted);
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            line-height: 1.5;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .bouton{
+            background-color: transparent;
+            padding: 10px;
+            border-radius: 5px;
+            display: inline;
+        }
+        
+        .bouton1{
+            background-color: transparent;
+            padding: 10px;
+            border-radius: 5px;
+            display: inline;
+        }
+    </style>
+</head>
+<body>
+    <section class="top-page">
+        <header class="header">
+            <img src="IMAGES/VV LOGO.png" alt="Ceci est le logo du site">
+            <nav class="nav">
+                <div class="bouton" id="b1"><a href="#concept">CONCEPT</a></div>
+                <div class="bouton" id="b2"><a href="#fonct">FONCTIONNEMENT</a></div>
+                <div class="bouton" id="b3"><a href="#objectifs">OBJECTIFS</a></div>
+                <div class="bouton" id="b4"><a href="#odd">ODD</a></div>
+            </nav>
+            <div class="bouton" id="b5"><a href="#contact" style="color:black; text-decoration:none;">NOUS CONTACTER</a></div>
+        </header>
+ 
+        <div class="hero-bg-particles">
+            <div class="particle" style="left:10%; --dur:9s; --delay:0s; --drift:30px;"></div>
+            <div class="particle" style="left:25%; --dur:12s; --delay:2s; --drift:-20px;"></div>
+            <div class="particle" style="left:50%; --dur:8s; --delay:1s; --drift:50px;"></div>
+            <div class="particle" style="left:70%; --dur:11s; --delay:3s; --drift:-30px;"></div>
+            <div class="particle" style="left:85%; --dur:10s; --delay:0.5s; --drift:20px;"></div>
+            <div class="particle" style="left:40%; --dur:7s; --delay:4s; --drift:-40px;"></div>
+        </div>
+ 
+        <div class="grid-lines"></div>
+ 
+        <div class="hero-inner">
+            <div class="landing-page">
+                <h1 class="big-title">VISION VERTE,<br> <span style="color: #3cf397;">INNOVER SANS DETRUIRE.</span></h1>
+                <br>
+                <p>Pousser les limites de la culture traditionnelle grâce à l'aéroponie intelligente : plus de rendement, moins d'eau, zéro pesticide, zéro compromis sur la qualité.</p>
+                <br>
+  
+                <br>
+                <div class="stats-banner">
+                    <div class="stat-card">
+                        <div class="stat-value">95%</div>
+                        <div class="stat-label">Eau<br>économisée</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">3×</div>
+                        <div class="stat-label">Croissance<br>accélérée</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">24/7</div>
+                        <div class="stat-label">Surveillance IA</div>
+                    </div>
+                </div>
+                <br>
+                <br>
+                <a class="scroll-down" href="#concept">Découvrir <i class="fas fa-angle-down"></i></a>
+            </div>
+ 
+            <div class="hero-visual">
+                <div class="plant-ring">
+                    <div class="orbit-dot"></div>
+                    <div class="orbit-dot"></div>
+                    <div class="orbit-dot"></div>
+                    <div class="orbit-dot"></div>
+                    <div class="plant-center">🌿</div>
+                    <div class="sensor-tags">
+                        <div class="sensor-tag">🌡 Temp : 24°C</div>
+                        <div class="sensor-tag">💧 Humidité : 78%</div>
+                        <div class="sensor-tag">⚗ pH : 6.2</div>
+                        <div class="sensor-tag">☀ Luminosité : OK</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+ 
+    <section class="concept" id="concept">
+        <div class="b1-concept">CONCEPT</div>
+        <div class="b2-concept">
+            <h1>Un système conçu pour l'avenir</h1>
+            <br>
+            <p>Combinant technologie avancée et respect de l'environnement, notre projet repense entièrement la production agricole</p>
+        </div>
+    </section>
+ 
+    <section class="features">
+        <div class="feature-grid">
+            <div class="feature-item">
+                <div class="feature-icon">🌿</div>
+                <h3>Écologie par design</h3>
+                <p>Nos structures sont fabriquées à partir de plastiques recyclés, transformant des déchets en outils de production agricole durable. Chaque module est pensé pour minimiser l'empreinte carbone.</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">🤖</div>
+                <h3>Intelligence artificielle embarquée</h3>
+                <p>Des algorithmes d'apprentissage automatique analysent en continu les données des capteurs pour ajuster les nutriments, la lumière et l'humidité — une gestion totalement autonome de la croissance.</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">💧</div>
+                <h3>Aéroponie : zéro sol, zéro gaspillage</h3>
+                <p>Les racines sont suspendues dans l'air et nourries par une fine brume de solution nutritive. Ce procédé réduit la consommation d'eau jusqu'à 95% comparé à l'agriculture conventionnelle.</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">🌍</div>
+                <h3>Impact local & création d'emplois</h3>
+                <p>En renforçant la sécurité alimentaire locale, le projet génère des opportunités économiques pour les communautés, formant une nouvelle génération d'agri-technologistes.</p>
+            </div>
+        </div>
+    </section>
+ 
+    <section class="fonct" id="fonct">
+        <div class="fonct-inner">
+            <div class="fonct-left">
+                <div class="b1-fonct">Fonctionnement</div>
+                <div class="b2-fonct">
+                    <h1>Comment ça marche?</h1>
+                    <br>
+                    <p>Un système en boucle fermée, entièrement automatisé, qui garantit une production optimale à chaque instant</p>
+                </div>
+ 
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-num">01</div>
+                        <div class="step-content">
+                            <div class="step-title">Racines suspendues dans l'air</div>
+                            <p class="step-desc">Les plantes sont maintenues dans des supports modulaires, leurs racines exposées à l'air libre pour une oxygénation maximale.</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-num">02</div>
+                        <div class="step-content">
+                            <div class="step-title">Pulvérisation de nutriments</div>
+                            <p class="step-desc">Des buses ultra-fines vaporisent une solution nutritive calibrée directement sur les racines selon des cycles programmés par l'IA.</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-num">03</div>
+                        <div class="step-content">
+                            <div class="step-title">Lecture des capteurs en temps réel</div>
+                            <p class="step-desc">Température, humidité, pH, luminosité et concentration en nutriments sont mesurés en permanence par un réseau de capteurs connectés.</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-num">04</div>
+                        <div class="step-content">
+                            <div class="step-title">Ajustement automatique par l'IA</div>
+                            <p class="step-desc">Le modèle d'IA analyse les données et corrige instantanément les paramètres pour garantir les conditions de croissance idéales.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+ 
+            <div class="fonct-right">
+                <div class="sensor-panel">
+                    <div class="sensor-panel-title">Dashboard capteurs — Temps réel</div>
+                    <div class="sensor-grid">
+                        <div class="sensor-item">
+                            <div class="sensor-val">24°C</div>
+                            <div class="sensor-bar"><div class="sensor-fill" style="--fill-width:68%;"></div></div>
+                            <div class="sensor-name">Température</div>
+                        </div>
+                        <div class="sensor-item">
+                            <div class="sensor-val">78%</div>
+                            <div class="sensor-bar"><div class="sensor-fill" style="--fill-width:78%;"></div></div>
+                            <div class="sensor-name">Humidité</div>
+                        </div>
+                        <div class="sensor-item">
+                            <div class="sensor-val">6.2</div>
+                            <div class="sensor-bar"><div class="sensor-fill" style="--fill-width:55%;"></div></div>
+                            <div class="sensor-name">pH</div>
+                        </div>
+                        <div class="sensor-item">
+                            <div class="sensor-val">94%</div>
+                            <div class="sensor-bar"><div class="sensor-fill" style="--fill-width:94%;"></div></div>
+                            <div class="sensor-name">Croissance</div>
+                        </div>
+                    </div>
+                </div>
+ 
+                <div class="ia-diagnostic">
+                    <div class="ia-diagnostic-title">IA — Diagnostic actif</div>
+                    <p>Tous les paramètres sont dans la plage optimale. Prochaine pulvérisation programmée dans <strong class="ia-highlight">4 min</strong>. Rendement estimé à <strong class="ia-highlight">+12%</strong> cette semaine.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+ 
+    <section class="objectifs" id="objectifs">
+        <div class="b1-objectifs">OBJECTIFS</div>
+        <h2 class="h2-objectifs">Quatre objectifs, un impact réel</h2>
+        <div class="objectives-grid">
+            <div class="obj-card">
+                <span class="obj-icon">💧</span>
+                <div class="obj-title">Économiser l'eau</div>
+                <p class="obj-text">Réduire jusqu'à 95% la consommation d'eau grâce à un système de récupération et de recyclage en circuit fermé.</p>
+            </div>
+            <div class="obj-card">
+                <span class="obj-icon">🥬</span>
+                <div class="obj-title">Aliments sains et locaux</div>
+                <p class="obj-text">Produire des légumes et herbes aromatiques de haute qualité nutritionnelle, sans pesticides ni produits chimiques.</p>
+            </div>
+            <div class="obj-card">
+                <span class="obj-icon">♻️</span>
+                <div class="obj-title">Valoriser les plastiques</div>
+                <p class="obj-text">Transformer les déchets plastiques en matières premières pour nos structures aéroponiques, fermant la boucle du recyclage.</p>
+            </div>
+            <div class="obj-card">
+                <span class="obj-icon">👨‍💼</span>
+                <div class="obj-title">Créer des emplois</div>
+                <p class="obj-text">Former et employer des jeunes dans un secteur agri-tech en pleine expansion, pour un développement économique durable.</p>
+            </div>
+        </div>
+    </section>
+ 
+    <section class="odd" id="odd">
+        <div class="odd-inner">
+            <div class="odd-intro">
+                <div class="odd-intro-text">
+                    <div class="b1-odd">ODD</div>
+                    <h2 class="h2-odd">Aligné sur les Objectifs de<br>Développement Durable</h2>
+                    <p class="p-odd">Notre projet contribue directement à 5 des 17 ODD des Nations Unies, en mettant l'innovation au service de l'humain et de la planète.</p>
+                </div>
+                <div class="odd-badges">
+                    <div class="odd-badge">
+                        <div class="odd-num" style="background:#DCA01E;">2</div>
+                        <span class="odd-badge-text">Faim Zéro</span>
+                    </div>
+                    <div class="odd-badge">
+                        <div class="odd-num" style="background:#26BDE2;">6</div>
+                        <span class="odd-badge-text">Eau propre</span>
+                    </div>
+                    <div class="odd-badge">
+                        <div class="odd-num" style="background:#FD6925;">9</div>
+                        <span class="odd-badge-text">Industrie & Innovation</span>
+                    </div>
+                    <div class="odd-badge">
+                        <div class="odd-num" style="background:#BF8B2E;">12</div>
+                        <span class="odd-badge-text">Consommation responsable</span>
+                    </div>
+                    <div class="odd-badge">
+                        <div class="odd-num" style="background:#3F7E44;">13</div>
+                        <span class="odd-badge-text">Action climatique</span>
+                    </div>
+                </div>
+            </div>
+ 
+            <div class="odd-cards">
+                <div class="odd-card" style="--card-color:#DCA01E; background:#fffbf0; border:1px solid #f0d98a;">
+                    <div class="odd-card-num">2</div>
+                    <div class="odd-card-title">Faim Zéro</div>
+                    <p class="odd-card-desc">Augmenter la production alimentaire locale grâce à une agriculture efficace et accessible.</p>
+                    <div class="odd-card-border" style="background:#DCA01E;"></div>
+                </div>
+                <div class="odd-card" style="--card-color:#26BDE2; background:#f0faff; border:1px solid #9dd8ef;">
+                    <div class="odd-card-num">6</div>
+                    <div class="odd-card-title">Eau propre</div>
+                    <p class="odd-card-desc">Réduire fortement la consommation d'eau grâce à la technologie aéroponique.</p>
+                    <div class="odd-card-border" style="background:#26BDE2;"></div>
+                </div>
+                <div class="odd-card" style="--card-color:#FD6925; background:#fff5f0; border:1px solid #fdc4a0;">
+                    <div class="odd-card-num">9</div>
+                    <div class="odd-card-title">Innovation</div>
+                    <p class="odd-card-desc">Utiliser l'intelligence artificielle pour moderniser l'agriculture et créer de l'infrastructure.</p>
+                    <div class="odd-card-border" style="background:#FD6925;"></div>
+                </div>
+                <div class="odd-card" style="--card-color:#BF8B2E; background:#fdf8f0; border:1px solid #e8d0a0;">
+                    <div class="odd-card-num">12</div>
+                    <div class="odd-card-title">Consommation responsable</div>
+                    <p class="odd-card-desc">Recycler les plastiques et réduire le gaspillage des ressources naturelles.</p>
+                    <div class="odd-card-border" style="background:#BF8B2E;"></div>
+                </div>
+                <div class="odd-card" style="--card-color:#3F7E44; background:#f0faf2; border:1px solid #a0d4a8;">
+                    <div class="odd-card-num">13</div>
+                    <div class="odd-card-title">Action climatique</div>
+                    <p class="odd-card-desc">Diminuer l'impact environnemental de la production agricole à grande échelle.</p>
+                    <div class="odd-card-border" style="background:#3F7E44;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+ 
+    <section class="contact" id="contact">
+        <div class="contact-inner">
+            <div class="contact-left">
+                <div class="b1-contact">Nous contacter</div>
+                <h2 class="h2-contact">Une question ?<br>Parlons-en.</h2>
+                <p class="p-contact">Notre équipe est disponible pour répondre à toutes vos questions sur le projet Vision Verte.</p>
+            </div>
+            <div class="contact-cards">
+                <div class="contact-card">
+                    <div class="contact-avatar">AA</div>
+                    <div class="contact-info">
+                        <div class="contact-name">Ayebie Antoinette</div>
+                        <a class="contact-link" href="mailto:ayebieantoinette@gmail.com">
+                            <i class="fas fa-envelope"></i> ayebieantoinette@gmail.com
+                        </a>
+                        <a class="contact-link" href="tel:+2250102867545">
+                            <i class="fas fa-phone"></i> +225 01 02 86 75 45
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-avatar">AM</div>
+                    <div class="contact-info">
+                        <div class="contact-name">Affia Marie-Christelle</div>
+                        <a class="contact-link" href="mailto:affiamariechristelle@gmail.com">
+                            <i class="fas fa-envelope"></i> affiamariechristelle@gmail.com
+                        </a>
+                        <a class="contact-link" href="tel:+2250799483794">
+                            <i class="fas fa-phone"></i> +225 07 99 48 37 94
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-avatar">KC</div>
+                    <div class="contact-info">
+                        <div class="contact-name">Kouakou Christ Evrard</div>
+                        <a class="contact-link" href="mailto:kocevra001@gmail.com">
+                            <i class="fas fa-envelope"></i> kocevra001@gmail.com
+                        </a>
+                        <a class="contact-link" href="tel:+2250507098696">
+                            <i class="fas fa-phone"></i> +225 05 07 09 86 96
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-avatar">YM</div>
+                    <div class="contact-info">
+                        <div class="contact-name">Yao Becely Marc-Emmanuel</div>
+                        <a class="contact-link" href="mailto:yaobecelymarcemmanuel@gmail.com">
+                            <i class="fas fa-envelope"></i> yaobecelymarcemmanuel@gmail.com
+                        </a>
+                        <a class="contact-link" href="tel:+2250565951227">
+                            <i class="fas fa-phone"></i> +225 05 65 95 12 27
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-card contact-card--featured">
+                    <div class="contact-avatar contact-avatar--org">RP</div>
+                    <div class="contact-info">
+                        <div class="contact-name">Raphael Alou<span class="contact-badge">CHEF DE PROJET</span></div>
+                        <a class="contact-link" href="mailto:rphaelalou@gmail.com">
+                            <i class="fas fa-envelope"></i> rphaelalou@gmail.com
+                        </a>
+                        <a class="contact-link" href="tel:+2250141962024">
+                            <i class="fas fa-phone"></i> +225 01 41 96 20 24
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+ 
+    <footer class="footer">
+        <h3>VISION VERTE</h3>
+        <h5>© 2026 VISION VERTE — Innover sans détruire</h5>
+        <div class="footer-separator"></div>
+        <div class="footer-links">
+            <div class="bouton1" id="B1"><a href="#concept">CONCEPT</a></div>
+            <div class="bouton1" id="B2"><a href="#fonct">FONCTIONNEMENT</a></div>
+            <div class="bouton1" id="B3"><a href="#objectifs">OBJECTIFS</a></div>
+            <div class="bouton1" id="B4"><a href="#odd">ODD</a></div>
+        </div>
+    </footer>
+</body>
+</html>
